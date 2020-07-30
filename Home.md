@@ -46,13 +46,13 @@ Sharing resources is easier than ever.
 
 ## How to use it?
 
-Tweet Pure Links comes in two ways. As a [browser extension](/Browser-Extension-Guide) and as a [User Script](/User-Script-Guide).
+Tweet Pure Links comes in two ways. As a [browser extension](https://github.com/luciomartinez/tweet-pure-links/wiki/Browser-Extension-Guide) and as a [User Script](https://github.com/luciomartinez/tweet-pure-links/wiki/User-Script-Guide).
 
 The simplest way would be installing it on your browser as an extension.  
-Take a look at the [browser extension guide](/Browser-Extension-Guide) to see the supported browsers.
+Take a look at the [browser extension guide](https://github.com/luciomartinez/tweet-pure-links/wiki/Browser-Extension-Guide) to see the supported browsers.
 
 If you are familiar with the concept of User Scripts, and you are using them already, then it will be simpler for you to install it as such.
-Read the [User Script guide](/User-Script-Guide) to see how to install it.
+Read the [User Script guide](https://github.com/luciomartinez/tweet-pure-links/wiki/User-Script-Guide) to see how to install it.
 
 ## Where it works?
 
