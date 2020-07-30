@@ -63,11 +63,3 @@ It works for [Twitter](https://twitter.com/), [TweetDeck](https://tweetdeck.twit
 The feature is not available for Media Tweets such as this one:
 
 ![media tweets](https://i.imgur.com/ANJDsF0.png)
-
-## Icons
-
-Icons provided by [Icons8](https://icons8.com). See the icons [LICENSE](https://raw.githubusercontent.com/luciomartinez/fix-twitter-links/main/icons/LICENSE) file.
-
-## License
-
-Software licensed under MIT license. See the [LICENSE](https://raw.githubusercontent.com/luciomartinez/fix-twitter-links/main/LICENSE) file.
