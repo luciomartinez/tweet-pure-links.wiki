@@ -49,10 +49,10 @@ Sharing resources is easier than ever.
 Tweet Pure Links comes in two ways. As a [browser extension](browser-extension/README.md) and as a [User Script](user-script/README.md).
 
 The simplest way would be installing it on your browser as an extension.  
-Take a look at the [extension guide](browser-extension/README.md) to see the supported browsers.
+Take a look at the [browser extension guide](https://github.com/luciomartinez/tweet-pure-links/wiki/Browser-Extension-Guide) to see the supported browsers.
 
 If you are familiar with the concept of User Scripts, and you are using them already, then it will be simpler for you to install it as such.
-Read the [User Script guide](user-script/README.md) to see how to install it.
+Read the [User Script guide](https://github.com/luciomartinez/tweet-pure-links/wiki/User-Script-Guide) to see how to install it.
 
 ## Where it works?
 
