@@ -46,7 +46,7 @@ Sharing resources is easier than ever.
 
 ## How to use it?
 
-Tweet Pure Links comes in two ways. As a [browser extension](/Browser-Extension-Guide and as a [User Script](/User-Script-Guide).
+Tweet Pure Links comes in two ways. As a [browser extension](/Browser-Extension-Guide) and as a [User Script](/User-Script-Guide).
 
 The simplest way would be installing it on your browser as an extension.  
 Take a look at the [browser extension guide](/Browser-Extension-Guide) to see the supported browsers.
