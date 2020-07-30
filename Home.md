@@ -33,7 +33,7 @@ Real scenario
  1. Navigating through Twitter's timeline there's a Tweet regarding an interesting article
  2. You want to share it with your peeps
  3. Copy the link and go to your message app
- 4. Past the link and whoa la, it's an awful link looking something like http://t.co/Imp051b13T0R3ad
+ 4. Past the link and whoa la, it's an awful link looking something like `http://t.co/Imp051b13T0R3ad`
  
 Usual workaround
  1. Open the link on the browser
