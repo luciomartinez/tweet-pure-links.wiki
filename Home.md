@@ -10,7 +10,6 @@ Table of contents:
  - [Why](#why-would-it-be-helpful)
  - [How](#how-to-use-it)
  - [Where](#where-it-works)
- - [Known issues](#known-issues)
 
 ## What's it?
 
@@ -57,9 +56,3 @@ Read the [User Script guide](https://github.com/luciomartinez/tweet-pure-links/w
 ## Where it works?
 
 It works for [Twitter](https://twitter.com/), [TweetDeck](https://tweetdeck.twitter.com/) and [Mobile Twitter](https://mobile.twitter.com/).
-
-## Known issues
-
-The feature is not available for Media Tweets such as this one:
-
-![media tweets](https://i.imgur.com/ANJDsF0.png)
